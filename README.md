@@ -20,7 +20,7 @@ wie het meest kopen, wie afhaken, en hoe we meer omzet kunnen halen uit bestaand
 
 🖥️ **Query:** [1_klantengroep_segmentatie.sql](1_customer_segmentation.sql)
 
-📈 **Grafiek:** ![customer_segmentation](images/1_customer_segementation.png)
+📈 **Grafiek:** ![customer_segmentation](images/1_customer_segmentation.png)
 
 📊 **Belangrijkste bevindingen:**
 - Hoog segment (25% van de klanten) zorgt voor **66% van alle omzet** ($135,4 mln).  
